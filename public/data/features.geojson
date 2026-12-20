@@ -1,0 +1,875 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "name": "武汉大学",
+        "category": "学习",
+        "theme": "校园文化",
+        "tags": [
+          "高校",
+          "建筑",
+          "樱花"
+        ],
+        "description": "百年名校，被誉为中国最美大学之一，樱花季更是游人如织。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.375439,
+          30.536677
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "name": "华中科技大学",
+        "category": "学习",
+        "theme": "校园文化",
+        "tags": [
+          "高校",
+          "森林校园"
+        ],
+        "description": "以工科见长的全国重点大学，校园被誉为'森林大学'。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.396463,
+          30.451521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "name": "中国地质大学（武汉）",
+        "category": "学习",
+        "theme": "校园文化",
+        "tags": [
+          "高校",
+          "地学",
+          "博物馆"
+        ],
+        "description": "地学领域知名高校，拥有逸夫博物馆。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.395919,
+          30.52434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "name": "华中师范大学",
+        "category": "学习",
+        "theme": "校园文化",
+        "tags": [
+          "高校",
+          "桂子山"
+        ],
+        "description": "师范类重点大学，桂子山校区环境优美。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.355465,
+          30.519996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 5,
+        "name": "湖北省博物馆",
+        "category": "学习",
+        "theme": "文博探索",
+        "tags": [
+          "博物馆",
+          "历史",
+          "文化"
+        ],
+        "description": "国家一级博物馆，馆藏曾侯乙编钟、越王勾践剑等镇馆之宝，可深度领略荆楚文化。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.36,
+          30.564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 6,
+        "name": "湖北省图书馆",
+        "category": "学习",
+        "theme": "文博探索",
+        "tags": [
+          "图书馆",
+          "自习",
+          "文化"
+        ],
+        "description": "中国最早成立的省级图书馆之一，百年书香沉淀，阅读与自习的绝佳去处。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.324272,
+          30.558551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 7,
+        "name": "武汉图书馆",
+        "category": "学习",
+        "theme": "文博探索",
+        "tags": [
+          "图书馆",
+          "阅读"
+        ],
+        "description": "武汉市综合性公共图书馆，服务市民阅读。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.251135,
+          30.608214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 8,
+        "name": "洪山图书馆",
+        "category": "学习",
+        "theme": "文博探索",
+        "tags": [
+          "图书馆",
+          "社区"
+        ],
+        "description": "洪山区公共图书馆，服务周边高校学生和社区居民。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.341,
+          30.507
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 9,
+        "name": "江汉关博物馆",
+        "category": "学习",
+        "theme": "文博探索",
+        "tags": [
+          "博物馆",
+          "近代史",
+          "建筑"
+        ],
+        "description": "全国重点文物保护单位，见证武汉近代开埠通商的百年历史。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.297593,
+          30.576003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 10,
+        "name": "辛亥革命武昌起义纪念馆",
+        "category": "学习",
+        "theme": "文博探索",
+        "tags": [
+          "纪念馆",
+          "革命历史",
+          "建筑"
+        ],
+        "description": "又称红楼，辛亥革命第一枪在此打响，是了解近代史的重要场所。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.306331,
+          30.542299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 11,
+        "name": "武汉科学技术馆",
+        "category": "学习",
+        "theme": "文博探索",
+        "tags": [
+          "科技馆",
+          "科普",
+          "亲子"
+        ],
+        "description": "位于汉口江滩，互动式科普展馆，适合带孩子探索科学与自然。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.299813,
+          30.579382
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 12,
+        "name": "粮道街",
+        "category": "美食",
+        "theme": "地道美食",
+        "tags": [
+          "网红",
+          "小吃",
+          "文艺"
+        ],
+        "description": "武汉老牌美食街，各类创意小吃与老武汉味道并存，本地人最爱逛的过早老街之一。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.309522,
+          30.549175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 13,
+        "name": "户部巷",
+        "category": "美食",
+        "theme": "地道美食",
+        "tags": [
+          "小吃街",
+          "老字号",
+          "必打卡"
+        ],
+        "description": "武汉最著名的汉味小吃一条街，热干面、豆皮、汤包应有尽有。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.294001,
+          30.550294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 14,
+        "name": "吉庆街",
+        "category": "美食",
+        "theme": "地道美食",
+        "tags": [
+          "夜市",
+          "大排档",
+          "民俗"
+        ],
+        "description": "百年老街，白天逛民俗、晚上吃夜市，体验地道武汉生活。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.287417,
+          30.588482
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 15,
+        "name": "楚河汉街",
+        "category": "美食",
+        "theme": "地道美食",
+        "tags": [
+          "商业街",
+          "餐饮",
+          "夜景"
+        ],
+        "description": "现代商业街与楚河景观结合，汇聚全国美食与武汉特色餐厅。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.329142,
+          30.560629
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 16,
+        "name": "财大小吃街",
+        "category": "美食",
+        "theme": "地道美食",
+        "tags": [
+          "小吃街",
+          "高校",
+          "平价"
+        ],
+        "description": "高校周边热门美食街，物美价廉。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.378547,
+          30.477167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 17,
+        "name": "保成路夜市",
+        "category": "美食",
+        "theme": "地道美食",
+        "tags": [
+          "夜市",
+          "购物",
+          "小吃"
+        ],
+        "description": "武汉传统夜市，夜间美食与购物好去处。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.284642,
+          30.585808
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 18,
+        "name": "万松园美食街",
+        "category": "美食",
+        "theme": "地道美食",
+        "tags": [
+          "美食街",
+          "夜宵",
+          "小龙虾"
+        ],
+        "description": "汉口老牌美食聚集地，小龙虾、烧烤、火锅，夜宵天堂。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.266695,
+          30.588177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 19,
+        "name": "昙华林",
+        "category": "美食",
+        "theme": "文艺街区",
+        "tags": [
+          "文艺",
+          "咖啡",
+          "小吃"
+        ],
+        "description": "文艺老街里的美食聚集地，咖啡馆、甜品店与地道小吃交织。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.308791,
+          30.55194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 20,
+        "name": "黄鹤楼",
+        "category": "摄影",
+        "theme": "地标观光",
+        "tags": [
+          "地标",
+          "历史建筑",
+          "必打卡"
+        ],
+        "description": "天下江山第一楼，武汉城市地标，登楼远眺长江大桥的绝佳机位。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.297109,
+          30.547064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 21,
+        "name": "武汉长江大桥",
+        "category": "摄影",
+        "theme": "地标观光",
+        "tags": [
+          "桥梁",
+          "日落",
+          "城市风光"
+        ],
+        "description": "万里长江第一桥，日落时分桥体与江面交相辉映，出片率极高。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.287517,
+          30.549644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 22,
+        "name": "古德寺",
+        "category": "摄影",
+        "theme": "地标观光",
+        "tags": [
+          "寺庙",
+          "建筑",
+          "小众"
+        ],
+        "description": "融合欧亚风格的独特寺庙建筑，是武汉最特别的拍照打卡地之一。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.302507,
+          30.620746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 23,
+        "name": "晴川阁",
+        "category": "摄影",
+        "theme": "地标观光",
+        "tags": [
+          "古建筑",
+          "江景",
+          "历史"
+        ],
+        "description": "与黄鹤楼隔江相望，楚天第一名楼，古风建筑与江景完美融合。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.279431,
+          30.558395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 24,
+        "name": "江汉路步行街",
+        "category": "摄影",
+        "theme": "地标观光",
+        "tags": [
+          "街拍",
+          "建筑",
+          "商业"
+        ],
+        "description": "百年商业老街，欧式建筑林立，夜景街拍圣地。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.28535,
+          30.581775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 25,
+        "name": "东湖磨山",
+        "category": "摄影",
+        "theme": "自然风光",
+        "tags": [
+          "登高",
+          "湖景",
+          "自然",
+          "登山",
+          "徒步"
+        ],
+        "description": "东湖畔的登高望远之地，楚天台俯瞰湖光山色，山林步道蜿蜒，四季皆景。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.40668,
+          30.548743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 26,
+        "name": "洪山体育馆",
+        "category": "运动",
+        "theme": "运动场馆",
+        "tags": [
+          "篮球",
+          "羽毛球",
+          "室内"
+        ],
+        "description": "武汉老牌体育馆，篮球、羽毛球、乒乓球场地齐全，市民健身热门地。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.328239,
+          30.54953
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 27,
+        "name": "塔子湖体育中心",
+        "category": "运动",
+        "theme": "运动场馆",
+        "tags": [
+          "综合",
+          "足球",
+          "游泳"
+        ],
+        "description": "综合性体育公园，足球场、篮球馆、游泳馆一应俱全。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.280952,
+          30.645905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 28,
+        "name": "武汉体育中心",
+        "category": "运动",
+        "theme": "运动场馆",
+        "tags": [
+          "大型场馆",
+          "赛事",
+          "跑步"
+        ],
+        "description": "曾举办军运会开闭幕式，集体育场、体育馆、游泳馆于一体。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.166027,
+          30.502413
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 29,
+        "name": "光谷国际网球中心",
+        "category": "运动",
+        "theme": "运动场馆",
+        "tags": [
+          "网球",
+          "赛事",
+          "健身"
+        ],
+        "description": "武汉网球公开赛主场，国际级网球场馆，也是市民运动健身的好去处。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.45619,
+          30.475428
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 30,
+        "name": "青山江滩跑道",
+        "category": "运动",
+        "theme": "运动场馆",
+        "tags": [
+          "跑步",
+          "滨江",
+          "户外"
+        ],
+        "description": "长江边的专业塑胶跑道，视野开阔，是跑步爱好者的天堂。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.376393,
+          30.641409
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 31,
+        "name": "东湖绿道",
+        "category": "放松",
+        "theme": "自然风光",
+        "tags": [
+          "骑行",
+          "散步",
+          "湖景"
+        ],
+        "description": "全长超100公里的城市绿道，骑行散步皆宜，享受湖风拂面的惬意。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.401065,
+          30.547882
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 32,
+        "name": "沙湖公园",
+        "category": "放松",
+        "theme": "自然风光",
+        "tags": [
+          "湿地",
+          "荷花",
+          "生态"
+        ],
+        "description": "城市中心的生态湿地公园，荷花季美不胜收，闹中取静。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.330249,
+          30.569292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 33,
+        "name": "解放公园",
+        "category": "放松",
+        "theme": "自然风光",
+        "tags": [
+          "公园",
+          "绿地",
+          "老城区"
+        ],
+        "description": "汉口历史最悠久的城市公园，绿树成荫，适合午后散步和发呆。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.294036,
+          30.609896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 34,
+        "name": "汉口江滩",
+        "category": "放松",
+        "theme": "自然风光",
+        "tags": [
+          "滨江",
+          "日落",
+          "地标"
+        ],
+        "description": "亚洲最大的滨江公园，傍晚散步看日落，感受江城慢生活。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.310726,
+          30.608925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 35,
+        "name": "武昌江滩",
+        "category": "放松",
+        "theme": "自然风光",
+        "tags": [
+          "滨江",
+          "日落",
+          "散步"
+        ],
+        "description": "武昌段的滨江休闲带，观长江落日，感受大江大湖的壮阔。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.313606,
+          30.585189
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 36,
+        "name": "月湖公园",
+        "category": "放松",
+        "theme": "自然风光",
+        "tags": [
+          "湖泊",
+          "文艺",
+          "安静"
+        ],
+        "description": "琴台之畔的静谧湖泊，古琴台与湖水相伴，文艺又安静。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.252206,
+          30.559645
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 37,
+        "name": "东湖",
+        "category": "放松",
+        "theme": "自然风光",
+        "tags": [
+          "运动",
+          "休闲",
+          "摄影"
+        ],
+        "description": "亚洲最大的城中湖，绿道全长101公里。适合骑行、跑步、散步、野餐，湖边落雁岛更是拍照圣地，四季皆景。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.381,
+          30.561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 38,
+        "name": "东湖风景区",
+        "category": "放松",
+        "theme": "自然风光",
+        "tags": [
+          "运动",
+          "休闲",
+          "摄影"
+        ],
+        "description": "东湖由听涛、磨山、落雁、吹笛等景区组成，水域面积约34平方公里，是中国最大的城中湖之一。"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              114.3655,
+              30.556
+            ],
+            [
+              114.371147,
+              30.567013
+            ],
+            [
+              114.368974,
+              30.575795
+            ],
+            [
+              114.37034,
+              30.574183
+            ],
+            [
+              114.388,
+              30.5785
+            ],
+            [
+              114.432992,
+              30.564822
+            ],
+            [
+              114.428,
+              30.5555
+            ],
+            [
+              114.407613,
+              30.551031
+            ],
+            [
+              114.3655,
+              30.556
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

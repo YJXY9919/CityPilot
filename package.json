@@ -1,0 +1,22 @@
+{
+  "name": "citypilot",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run data:validate && npm run data:build && vite build",
+    "preview": "vite preview",
+    "data:validate": "node scripts/validate-data.mjs",
+    "data:build": "node scripts/build-geojson.mjs"
+  },
+  "dependencies": {
+    "ol": "^10.9.0",
+    "vue": "^3.5.34",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.6",
+    "vite": "^8.0.12"
+  }
+}
