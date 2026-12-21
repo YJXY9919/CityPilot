@@ -15,7 +15,11 @@
 | --- | --- |
 | ![地图路线](docs/screenshots/map-route.jpg) | ![AI 推荐](docs/screenshots/ai-recommend.jpg) |
 
-> 演示视频：录屏 / GIF 待补。
+### 演示视频
+
+约 31 秒，依次演示首页浏览、地点卡片、地图路线和 AI 兴趣推荐。
+
+<video src="docs/demo/walkthrough.mp4" controls width="100%"></video>
 
 ## 产品说明
 
@@ -86,6 +90,7 @@ CityPilot/
 ├── api/deepseek.js             # 可选的 Serverless 代理函数（Vercel/Netlify）
 ├── .github/workflows/          # GitHub Actions 部署工作流
 ├── docs/screenshots/           # 演示截图
+├── docs/demo/                  # 演示视频
 ├── public/
 │   ├── data/features.geojson   # 地图图层，派生产物，别手改
 │   ├── icons/                  # 分类图标
